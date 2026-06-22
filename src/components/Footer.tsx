@@ -1,4 +1,4 @@
-import { Heart } from 'lucide-react';
+// import { Heart } from 'lucide-react';
 import { socialLinks } from '../data/constants';
 
 const Footer = () => {
@@ -33,8 +33,8 @@ const Footer = () => {
 
           {/* Copyright */}
           <p className="text-sm text-slate-500 flex items-center gap-1">
-            © {currentYear} Mohammed Mustafa. Made with
-            <Heart className="w-3.5 h-3.5 text-red-400 fill-red-400" />
+            © {currentYear} Mohammed Mustafa.
+            {/* <Heart className="w-3.5 h-3.5 text-red-400 fill-red-400" /> */}
           </p>
         </div>
       </div>
